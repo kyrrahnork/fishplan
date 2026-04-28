@@ -1,0 +1,1211 @@
+{
+  "effectiveDate": "2025-07-01",
+  "expirationDate": "2026-06-30",
+  "source": "WDFW 2025-2026 Sport Fishing Rules via eRegulations.com",
+  "locations": {
+    "american-lake-pierce": {
+      "name": "American Lake",
+      "county": "Pierce",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Combined daily limit of trout and kokanee is 5. Chumming permitted." },
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Combined daily limit of trout and kokanee is 5." }
+      ]
+    },
+    "baker-lake-whatcom": {
+      "name": "Baker Lake",
+      "county": "Whatcom",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 10, "minSize": 8, "maxSize": 12, "gearRestrictions": null, "specialNotes": "Chumming permitted." },
+        { "species": "Salmon", "seasonOpen": "07-12", "seasonClose": "08-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Release all salmon other than sockeye." }
+      ]
+    },
+    "beaver-lake-clallam": {
+      "name": "Beaver Lake",
+      "county": "Clallam",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules. Two-Pole not allowed.", "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "big-lake-skagit": {
+      "name": "Big Lake",
+      "county": "Skagit",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Salmon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Landlocked salmon rules." }
+      ]
+    },
+    "black-lake-thurston": {
+      "name": "Black Lake",
+      "county": "Thurston",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Crappie", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": 9, "maxSize": null, "gearRestrictions": null, "specialNotes": null }
+      ]
+    },
+    "blue-lake-cowlitz": {
+      "name": "Blue Lake",
+      "county": "Cowlitz",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules. Two-Pole not allowed.", "specialNotes": "Catch-and-release only." }
+      ]
+    },
+    "cady-lake-mason": {
+      "name": "Cady Lake",
+      "county": "Mason",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Fly fishing only. Two-Pole not allowed. Internal combustion motors prohibited.", "specialNotes": "Catch-and-release only." }
+      ]
+    },
+    "chain-lake-snohomish": {
+      "name": "Chain Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": null }
+      ]
+    },
+    "coldwater-lake-cowlitz": {
+      "name": "Coldwater Lake",
+      "county": "Cowlitz",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 1, "minSize": 18, "maxSize": null, "gearRestrictions": "Selective gear rules. Two-Pole not allowed.", "specialNotes": "CLOSED WATERS - all inlet and outlet streams." }
+      ]
+    },
+    "cushman-lake-mason": {
+      "name": "Cushman Lake",
+      "county": "Mason",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": 8, "maxSize": 18, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "No fishing for or retention of salmon allowed." }
+      ]
+    },
+    "diablo-lake-whatcom": {
+      "name": "Diablo Lake",
+      "county": "Whatcom",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "drano-lake-skamania": {
+      "name": "Drano Lake",
+      "county": "Skamania",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Salmon and hatchery steelhead", "seasonOpen": "03-16", "seasonClose": "06-30", "dailyLimit": 2, "minSize": 12, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Release all salmon other than hatchery Chinook." },
+        { "species": "Salmon", "seasonOpen": "08-01", "seasonClose": "10-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Anti-snagging rule", "specialNotes": "Up to 1 adult salmon may be retained." }
+      ]
+    },
+    "elk-lake-clallam": {
+      "name": "Elk Lake",
+      "county": "Clallam",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "05-24", "seasonClose": "10-15", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Release all kokanee." },
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "10-15", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": null }
+      ]
+    }
+,
+    "gibbs-lake-jefferson": {
+      "name": "Gibbs Lake",
+      "county": "Jefferson",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 1, "minSize": 18, "maxSize": null, "gearRestrictions": "Selective gear rules. Internal combustion motors prohibited. Two-Pole not allowed.", "specialNotes": null }
+      ]
+    },
+    "goodwin-lake-snohomish": {
+      "name": "Lake Goodwin",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Chumming permitted. Statewide min. size/daily limit." }
+      ]
+    },
+    "gorge-lake-whatcom": {
+      "name": "Gorge Lake",
+      "county": "Whatcom",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "horseshoe-lake-jefferson": {
+      "name": "Horseshoe Lake",
+      "county": "Jefferson",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 1, "minSize": 18, "maxSize": null, "gearRestrictions": "Selective gear rules. Two-Pole not allowed. Internal combustion motors prohibited.", "specialNotes": "Foot access only on Pope Resources land." }
+      ]
+    },
+    "lone-lake-island": {
+      "name": "Lone Lake",
+      "county": "Island",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 1, "minSize": 18, "maxSize": null, "gearRestrictions": "Selective gear rules. Internal combustion motors prohibited.", "specialNotes": null }
+      ]
+    },
+    "martha-lake-snohomish": {
+      "name": "Martha Lake (Warm Beach)",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": null }
+      ]
+    },
+    "mayfield-lake-lewis": {
+      "name": "Mayfield Lake",
+      "county": "Lewis",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": 8, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Release wild rainbow trout and wild cutthroat trout." },
+        { "species": "Salmon", "seasonOpen": "09-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 adults may be retained. Release all salmon other than hatchery Chinook and hatchery coho." }
+      ]
+    },
+    "merrill-lake-cowlitz": {
+      "name": "Merrill Lake",
+      "county": "Cowlitz",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Fly fishing only. Internal combustion motors prohibited. Two-Pole not allowed.", "specialNotes": "Catch-and-release only." }
+      ]
+    },
+    "merwin-lake-clark": {
+      "name": "Merwin Lake",
+      "county": "Clark",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." },
+        { "species": "Salmon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Landlocked salmon rules." }
+      ]
+    },
+    "pleasant-lake-clallam": {
+      "name": "Lake Pleasant",
+      "county": "Clallam",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": 8, "maxSize": 18, "gearRestrictions": "Two-Pole not allowed", "specialNotes": null }
+      ]
+    },
+    "pass-lake-skagit": {
+      "name": "Pass Lake",
+      "county": "Skagit",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Motors prohibited. Fly fishing only.", "specialNotes": "Release all trout. Statewide min. size/daily limit for other game fish." }
+      ]
+    },
+    "rattlesnake-lake-king": {
+      "name": "Rattlesnake Lake",
+      "county": "King",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": null }
+      ]
+    },
+    "riffe-lake-lewis": {
+      "name": "Riffe Lake",
+      "county": "Lewis",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." },
+        { "species": "Salmon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Landlocked salmon rules." }
+      ]
+    },
+    "ross-lake-whatcom": {
+      "name": "Ross Lake",
+      "county": "Whatcom",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Eastern brook trout", "seasonOpen": "07-01", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules. Two-Pole not allowed.", "specialNotes": null },
+        { "species": "Other trout", "seasonOpen": "07-01", "seasonClose": "10-31", "dailyLimit": 1, "minSize": 16, "maxSize": null, "gearRestrictions": "Selective gear rules. Two-Pole not allowed.", "specialNotes": null }
+      ]
+    },
+    "sammamish-lake-king": {
+      "name": "Lake Sammamish",
+      "county": "King",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Catch-and-release." },
+        { "species": "Salmon", "seasonOpen": "10-01", "seasonClose": "11-30", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Release all salmon other than coho." }
+      ]
+    },
+    "samish-lake-whatcom": {
+      "name": "Lake Samish",
+      "county": "Whatcom",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Cutthroat trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat count toward trout daily limit." }
+      ]
+    },
+    "scanewa-lake-lewis": {
+      "name": "Lake Scanewa",
+      "county": "Lewis",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": 8, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Release wild cutthroat trout and wild rainbow trout." },
+        { "species": "Salmon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 adults may be retained. Release all salmon other than hatchery Chinook and hatchery coho." }
+      ]
+    },
+    "shannon-lake-skagit": {
+      "name": "Lake Shannon",
+      "county": "Skagit",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 10, "minSize": 8, "maxSize": null, "gearRestrictions": null, "specialNotes": "Chumming permitted." }
+      ]
+    },
+    "silver-lake-cowlitz": {
+      "name": "Silver Lake",
+      "county": "Cowlitz",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Crappie", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": 9, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": null }
+      ]
+    },
+    "silver-lake-snohomish": {
+      "name": "Silver Lake (Everett)",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": 8, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide default rules. Year-round for lakes." },
+        { "species": "Largemouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide default rules." },
+        { "species": "Smallmouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide default rules." },
+        { "species": "Other game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide default rules." }
+      ]
+    },
+    "spada-lake-snohomish": {
+      "name": "Spada Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": 12, "gearRestrictions": "Selective gear rules. Internal combustion motors prohibited. Two-Pole not allowed.", "specialNotes": null }
+      ]
+    },
+    "stevens-lake-snohomish": {
+      "name": "Lake Stevens",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Chumming permitted. Statewide min. size/daily limit." }
+      ]
+    },
+    "sutherland-lake-clallam": {
+      "name": "Sutherland Lake",
+      "county": "Clallam",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": 8, "maxSize": 18, "gearRestrictions": "Two-Pole not allowed", "specialNotes": null }
+      ]
+    },
+    "swift-reservoir-skamania": {
+      "name": "Swift Reservoir",
+      "county": "Skamania",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "11-30", "dailyLimit": 10, "minSize": 8, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Release wild trout." },
+        { "species": "Salmon", "seasonOpen": "05-24", "seasonClose": "11-30", "dailyLimit": 10, "minSize": 8, "maxSize": 15, "gearRestrictions": null, "specialNotes": "Salmon count toward trout daily limit. No catch record card required." }
+      ]
+    },
+    "tapps-lake-pierce": {
+      "name": "Lake Tapps",
+      "county": "Pierce",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "teal-lake-jefferson": {
+      "name": "Teal Lake",
+      "county": "Jefferson",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 1, "minSize": 18, "maxSize": null, "gearRestrictions": "Selective gear rules. Two-Pole not allowed. Internal combustion motors prohibited.", "specialNotes": null }
+      ]
+    },
+    "vancouver-lake-clark": {
+      "name": "Vancouver Lake",
+      "county": "Clark",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Chumming permitted." }
+      ]
+    },
+    "washington-lake-king": {
+      "name": "Lake Washington",
+      "county": "King",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Kokanee", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": 8, "maxSize": 18, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Chumming permitted." },
+        { "species": "Trout", "seasonOpen": "03-01", "seasonClose": "06-30", "dailyLimit": 5, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Release rainbow trout over 20 inches." },
+        { "species": "Salmon", "seasonOpen": "09-16", "seasonClose": "10-31", "dailyLimit": 4, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Release all salmon other than coho." }
+      ]
+    },
+    "whatcom-lake-whatcom": {
+      "name": "Lake Whatcom",
+      "county": "Whatcom",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Two-Pole not allowed", "specialNotes": "Release cutthroat. Statewide min. size/daily limit." }
+      ]
+    },
+    "wynoochee-reservoir-grays-harbor": {
+      "name": "Wynoochee Reservoir",
+      "county": "Grays Harbor",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": null, "specialNotes": null }
+      ]
+    },
+    "yale-reservoir-clark": {
+      "name": "Yale Reservoir",
+      "county": "Clark",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." },
+        { "species": "Salmon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Landlocked salmon rules." }
+      ]
+    }
+,
+    "armstrong-lake-snohomish": {
+      "name": "Armstrong Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "ballinger-lake-snohomish": {
+      "name": "Ballinger Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Smallmouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 15, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 14 inches." },
+        { "species": "Largemouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": 12, "gearRestrictions": null, "specialNotes": "Max 12 inches except 1 over 17 inches." },
+        { "species": "Channel catfish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": null },
+        { "species": "Walleye", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 16, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 22 inches." },
+        { "species": "Other game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "beaver-lake-skagit": {
+      "name": "Beaver Lake",
+      "county": "Skagit",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Smallmouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 15, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 14 inches." },
+        { "species": "Largemouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": 12, "gearRestrictions": null, "specialNotes": "Max 12 inches except 1 over 17 inches." },
+        { "species": "Channel catfish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": null },
+        { "species": "Walleye", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 16, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 22 inches." },
+        { "species": "Other game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "bosworth-lake-snohomish": {
+      "name": "Bosworth Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Smallmouth bass", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 15, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 14 inches." },
+        { "species": "Largemouth bass", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 10, "minSize": null, "maxSize": 12, "gearRestrictions": null, "specialNotes": "Max 12 inches except 1 over 17 inches." },
+        { "species": "Channel catfish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 10, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": null },
+        { "species": "Walleye", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 16, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 22 inches." },
+        { "species": "Other game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "campbell-lake-skagit": {
+      "name": "Campbell Lake",
+      "county": "Skagit",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Grass carp", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": null, "minSize": null, "maxSize": null, "gearRestrictions": "May be taken by bow-and-arrow", "specialNotes": "No daily limit." },
+        { "species": "Other game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "cavanaugh-lake-skagit": {
+      "name": "Cavanaugh Lake",
+      "county": "Skagit",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Chumming permitted. Statewide min. size/daily limit." }
+      ]
+    },
+    "clear-lake-skagit": {
+      "name": "Clear Lake",
+      "county": "Skagit",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Smallmouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 15, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 14 inches." },
+        { "species": "Largemouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": 12, "gearRestrictions": null, "specialNotes": "Max 12 inches except 1 over 17 inches." },
+        { "species": "Channel catfish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": null },
+        { "species": "Walleye", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 16, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 22 inches." },
+        { "species": "Other game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "cottage-lake-king": {
+      "name": "Cottage Lake",
+      "county": "King",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Smallmouth bass", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 15, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 14 inches." },
+        { "species": "Largemouth bass", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 10, "minSize": null, "maxSize": 12, "gearRestrictions": null, "specialNotes": "Max 12 inches except 1 over 17 inches." },
+        { "species": "Channel catfish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 10, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": null },
+        { "species": "Walleye", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 16, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 22 inches." },
+        { "species": "Other game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "crabapple-lake-snohomish": {
+      "name": "Crabapple Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "echo-lake-snohomish": {
+      "name": "Echo Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "howard-lake-snohomish": {
+      "name": "Howard Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "ki-lake-snohomish": {
+      "name": "Ki Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "04-22", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "panther-lake-snohomish": {
+      "name": "Panther Lake",
+      "county": "Snohomish",
+      "type": "LAKE",
+      "region": "westside",
+      "rules": [
+        { "species": "Smallmouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 15, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 14 inches." },
+        { "species": "Largemouth bass", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": 12, "gearRestrictions": null, "specialNotes": "Max 12 inches except 1 over 17 inches." },
+        { "species": "Channel catfish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 10, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": null },
+        { "species": "Walleye", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 16, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Only 1 over 22 inches." },
+        { "species": "Other game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+      ]
+    },
+    "bogachiel-river": {
+      "name": "Bogachiel River",
+      "county": "Clallam",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Steelhead (hatchery)", "seasonOpen": "03-01", "seasonClose": "02-28", "dailyLimit": 3, "minSize": 20, "maxSize": null, "gearRestrictions": "Only 1 single-point barbless hook allowed. Internal combustion motors prohibited.", "specialNotes": "Nov 1-Feb: Min size 20 inches, daily limit 3." },
+        { "species": "Salmon", "seasonOpen": "07-01", "seasonClose": "12-15", "dailyLimit": 3, "minSize": 12, "maxSize": null, "gearRestrictions": "Only 1 single-point barbless hook allowed", "specialNotes": "Up to 2 adults including no more than 1 wild adult may be retained. Release sockeye." }
+      ]
+    },
+    "calawah-river": {
+      "name": "Calawah River",
+      "county": "Clallam",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Steelhead (hatchery)", "seasonOpen": "03-01", "seasonClose": "02-28", "dailyLimit": 3, "minSize": 20, "maxSize": null, "gearRestrictions": "Only 1 single-point barbless hook allowed. Internal combustion motors prohibited.", "specialNotes": "Nov 1-Feb: Min size 20 inches, daily limit 3." },
+        { "species": "Salmon", "seasonOpen": "07-01", "seasonClose": "12-15", "dailyLimit": 3, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 adults including no more than 1 wild adult may be retained." }
+      ]
+    },
+    "carbon-river": {
+      "name": "Carbon River",
+      "county": "Pierce",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Salmon", "seasonOpen": "09-01", "seasonClose": "10-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Anti-snagging rule. Night closure. Barbless hooks required.", "specialNotes": "Up to 2 adults may be retained. Release wild Chinook and chum." }
+      ]
+    },
+    "cascade-river": {
+      "name": "Cascade River",
+      "county": "Skagit",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Salmon", "seasonOpen": "07-01", "seasonClose": "07-15", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Anti-snagging rule. Night closure.", "specialNotes": "Up to 2 adults may be retained. Release all salmon other than hatchery Chinook." },
+        { "species": "Steelhead (hatchery)", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": null }
+      ]
+    },
+    "cedar-river": {
+      "name": "Cedar River",
+      "county": "King",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth to Cedar Falls (Landsburg Dam)",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "08-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Selective gear rules. Internal combustion motors prohibited.", "specialNotes": "Release cutthroat trout and wild rainbow trout. Statewide min. size/daily limit." },
+            { "species": "Salmon", "seasonOpen": "09-16", "seasonClose": "12-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule.", "specialNotes": "Release all salmon other than hatchery coho and sockeye." }
+          ]
+        },
+        {
+          "name": "Cedar Falls (Landsburg Dam) upstream",
+          "rules": [
+            { "species": "All species", "seasonOpen": null, "seasonClose": null, "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "CLOSED WATERS. Seattle watershed - no public access." }
+          ]
+        }
+      ]
+    },
+    "chambers-creek": {
+      "name": "Chambers Creek",
+      "county": "Pierce",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "11-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Selective gear rules.", "specialNotes": "Release cutthroat trout and wild rainbow trout." },
+        { "species": "Salmon", "seasonOpen": "07-01", "seasonClose": "11-15", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 4 adults may be retained. Release wild coho, wild Chinook and chum." }
+      ]
+    },
+    "chehalis-river": {
+      "name": "Chehalis River",
+      "county": "Grays Harbor",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "04-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "08-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Single-point barbless hooks required", "specialNotes": "Up to 2 adults may be retained. Release adult Chinook. Two-Pole allowed Aug-Dec." }
+      ]
+    },
+    "clearwater-river-jefferson": {
+      "name": "Clearwater River",
+      "county": "Jefferson",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Salmon", "seasonOpen": "09-01", "seasonClose": "09-30", "dailyLimit": 3, "minSize": 12, "maxSize": null, "gearRestrictions": "Only one barbless hook allowed. Internal combustion motors prohibited.", "specialNotes": "Up to 2 adults may be retained. Release Chinook and wild coho." }
+      ]
+    },
+    "deschutes-river": {
+      "name": "Deschutes River",
+      "county": "Thurston",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Release cutthroat trout and wild rainbow trout." },
+        { "species": "Salmon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 adults may be retained. Release coho." }
+      ]
+    },
+    "dosewallips-river": {
+      "name": "Dosewallips River",
+      "county": "Jefferson",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "08-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Release cutthroat trout and wild rainbow trout." },
+        { "species": "Salmon", "seasonOpen": "11-01", "seasonClose": "12-15", "dailyLimit": 2, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Release all salmon other than chum." }
+      ]
+    },
+    "dungeness-river": {
+      "name": "Dungeness River",
+      "county": "Clallam",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "10-23", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "10-23", "seasonClose": "11-30", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Release all salmon other than hatchery coho." }
+      ]
+    },
+    "green-river-king": {
+      "name": "Green (Duwamish) River",
+      "county": "King",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth (Elliott Bay) to S 277th St Bridge (Auburn)",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule.", "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Salmon", "seasonOpen": "08-20", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule.", "specialNotes": "Up to 3 of any combination of adult coho and chum. Release Chinook." }
+          ]
+        },
+        {
+          "name": "S 277th St Bridge to Auburn-Black Diamond Rd Bridge",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule.", "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Salmon", "seasonOpen": "09-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule.", "specialNotes": "Up to 3 of any combination of adult coho and chum. Release Chinook." }
+          ]
+        },
+        {
+          "name": "Auburn-Black Diamond Rd Bridge to Flaming Geyser Bridge",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "11-30", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule.", "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." }
+          ]
+        },
+        {
+          "name": "Flaming Geyser Bridge to Howard Hanson Dam",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "11-30", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": "Selective gear rules.", "specialNotes": "Release cutthroat trout and wild rainbow trout." }
+          ]
+        }
+      ]
+    },
+    "hoh-river": {
+      "name": "Hoh River",
+      "county": "Jefferson",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Steelhead (hatchery)", "seasonOpen": "02-16", "seasonClose": "02-15", "dailyLimit": 3, "minSize": 20, "maxSize": null, "gearRestrictions": "Only 1 single-point barbless hook allowed. Internal combustion motors prohibited.", "specialNotes": "Nov 1-Feb 15: Min size 20 inches, daily limit 3." },
+        { "species": "Salmon", "seasonOpen": "09-16", "seasonClose": "12-15", "dailyLimit": 3, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 adults including no more than 1 adult Chinook may be retained." }
+      ]
+    },
+    "humptulips-river": {
+      "name": "Humptulips River",
+      "county": "Grays Harbor",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "03-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "09-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Single-point barbless hooks required.", "specialNotes": "Up to 1 adult may be retained. Release wild Chinook and wild coho." }
+      ]
+    }
+,
+    "naselle-river": {
+      "name": "Naselle River",
+      "county": "Pacific",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "04-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "08-01", "seasonClose": "01-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Barbless hooks required. Anti-snagging rule. Night closure.", "specialNotes": "Up to 2 adults including no more than 1 wild coho may be retained. Release wild Chinook." }
+      ]
+    },
+    "nisqually-river": {
+      "name": "Nisqually River",
+      "county": "Pierce",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth to Military Reservation boundary (Fort Lewis)",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "07-01", "seasonClose": "11-22", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Barbless hooks required. Anti-snagging rule.", "specialNotes": "Release cutthroat trout and wild rainbow trout." },
+            { "species": "Salmon", "seasonOpen": "07-01", "seasonClose": "11-22", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Barbless hooks required. Anti-snagging rule.", "specialNotes": "Up to 2 adults may be retained. Release wild Chinook, wild coho, and chum." }
+          ]
+        },
+        {
+          "name": "Military Reservation boundary to Alder Dam",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "11-30", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules.", "specialNotes": "Release cutthroat trout and wild rainbow trout." }
+          ]
+        },
+        {
+          "name": "Alder Dam to La Grande Dam",
+          "rules": [
+            { "species": "All species", "seasonOpen": null, "seasonClose": null, "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "CLOSED WATERS." }
+          ]
+        }
+      ]
+    },
+    "nooksack-river": {
+      "name": "Nooksack River",
+      "county": "Whatcom",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth to Hwy 544 Bridge (Everson)",
+          "rules": [
+            { "species": "Steelhead (hatchery)", "seasonOpen": "12-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Anti-snagging rule. Night closure.", "specialNotes": null },
+            { "species": "Salmon", "seasonOpen": "08-01", "seasonClose": "10-27", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 wild coho, 2 chum, 2 hatchery Chinook, and 4 pink. Release wild Chinook." }
+          ]
+        },
+        {
+          "name": "Hwy 544 Bridge (Everson) to forks",
+          "rules": [
+            { "species": "Steelhead (hatchery)", "seasonOpen": "12-01", "seasonClose": "02-15", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Anti-snagging rule. Night closure.", "specialNotes": null },
+            { "species": "Salmon", "seasonOpen": "08-01", "seasonClose": "10-27", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 wild coho, 2 chum, 2 hatchery Chinook, and 4 pink. Release wild Chinook." }
+          ]
+        },
+        {
+          "name": "North Fork: mouth to Glacier Creek",
+          "rules": [
+            { "species": "Steelhead (hatchery)", "seasonOpen": "12-01", "seasonClose": "02-15", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Anti-snagging rule. Night closure.", "specialNotes": null },
+            { "species": "Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat and wild rainbow: min 14 inches." }
+          ]
+        },
+        {
+          "name": "South Fork: mouth to Skookum Creek",
+          "rules": [
+            { "species": "Steelhead (hatchery)", "seasonOpen": "12-01", "seasonClose": "02-15", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Anti-snagging rule. Night closure.", "specialNotes": null },
+            { "species": "Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat and wild rainbow: min 14 inches." }
+          ]
+        },
+        {
+          "name": "Middle Fork: mouth upstream",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules.", "specialNotes": "Cutthroat and wild rainbow: min 14 inches." }
+          ]
+        }
+      ]
+    },
+    "puyallup-river": {
+      "name": "Puyallup River",
+      "county": "Pierce",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth to Electron Dam (Powerhouse)",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "08-16", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule. Barbless hooks required.", "specialNotes": "Release cutthroat trout and wild rainbow trout." },
+            { "species": "Salmon", "seasonOpen": "08-16", "seasonClose": "10-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule. Barbless hooks required.", "specialNotes": "Up to 4 adults including no more than 2 adult Chinook or 2 adult coho. Release chum and wild Chinook." }
+          ]
+        },
+        {
+          "name": "Electron Dam upstream to Mowich River",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "10-31", "dailyLimit": 2, "minSize": 14, "maxSize": null, "gearRestrictions": "Selective gear rules.", "specialNotes": "Release cutthroat trout and wild rainbow trout." }
+          ]
+        }
+      ]
+    },
+    "quillayute-river": {
+      "name": "Quillayute River",
+      "county": "Clallam",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Steelhead (hatchery)", "seasonOpen": "03-01", "seasonClose": "02-28", "dailyLimit": 3, "minSize": 20, "maxSize": null, "gearRestrictions": "Only 1 single-point barbless hook allowed. Internal combustion motors prohibited.", "specialNotes": "Nov 1-Feb: Min size 20 inches, daily limit 3." },
+        { "species": "Salmon", "seasonOpen": "02-01", "seasonClose": "12-15", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 3 adults including no more than 1 wild adult may be retained. Release sockeye." }
+      ]
+    },
+    "quinault-river": {
+      "name": "Quinault River (Upper)",
+      "county": "Grays Harbor",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Steelhead (hatchery)", "seasonOpen": "05-24", "seasonClose": "04-15", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Only one barbless hook allowed. Internal combustion motors prohibited.", "specialNotes": "Permissible to retain steelhead with dorsal fin height less than 2 1/8 inches." },
+        { "species": "Salmon", "seasonOpen": "07-01", "seasonClose": "11-30", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 2 adults may be retained. Release sockeye and chum." }
+      ]
+    },
+    "samish-river": {
+      "name": "Samish River",
+      "county": "Skagit",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "09-30", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "08-01", "seasonClose": "09-30", "dailyLimit": 2, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Only 1 single-point hook allowed.", "specialNotes": "Release chum, pink, and wild coho." }
+      ]
+    },
+    "sammamish-river": {
+      "name": "Sammamish River",
+      "county": "King",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "08-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Release cutthroat trout and wild rainbow trout." }
+      ]
+    },
+    "satsop-river": {
+      "name": "Satsop River",
+      "county": "Grays Harbor",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "03-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "10-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Single-point barbless hooks required", "specialNotes": "Up to 2 adults Oct, 1 adult Nov-Dec. Release adult Chinook." }
+      ]
+    },
+    "sauk-river": {
+      "name": "Sauk River",
+      "county": "Skagit",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "All game fish", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules. Internal combustion motors prohibited.", "specialNotes": "Catch-and-release. Except: 2 hatchery steelhead may be retained." }
+      ]
+    },
+    "skagit-river": {
+      "name": "Skagit River",
+      "county": "Skagit",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth to Hwy 536 (Mt. Vernon)",
+          "rules": [
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "03-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Trout", "seasonOpen": "03-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 8, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Cutthroat and wild rainbow: min 14\"." },
+            { "species": "Salmon", "seasonOpen": "08-16", "seasonClose": "10-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure", "specialNotes": "Up to 2 coho and 2 pink. Release Chinook, chum, and sockeye." }
+          ]
+        },
+        {
+          "name": "Hwy 536 (Mt. Vernon) to Gilligan Creek",
+          "rules": [
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 8, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Cutthroat and wild rainbow: min 14\"." },
+            { "species": "Salmon (sockeye)", "seasonOpen": "07-01", "seasonClose": "07-15", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Release all salmon other than sockeye." },
+            { "species": "Salmon (coho/pink)", "seasonOpen": "08-16", "seasonClose": "10-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure", "specialNotes": "Up to 2 coho and 2 pink. Release Chinook, chum, and sockeye." }
+          ]
+        },
+        {
+          "name": "Gilligan Creek to Dalles Bridge (Concrete)",
+          "rules": [
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Selective gear rules, single barbless hook only, max 1/2\" point to shank", "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 8, "maxSize": null, "gearRestrictions": "Selective gear rules, single barbless hook only", "specialNotes": "Cutthroat and wild rainbow: min 14\"." },
+            { "species": "Salmon (sockeye)", "seasonOpen": "07-01", "seasonClose": "07-15", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure", "specialNotes": "Release all salmon other than sockeye." },
+            { "species": "Salmon (coho/pink)", "seasonOpen": "09-01", "seasonClose": "10-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Bait prohibited Sept. Single-point barbless hooks.", "specialNotes": "Up to 2 coho and 2 pink. Release Chinook, chum, and sockeye." }
+          ]
+        },
+        {
+          "name": "Dalles Bridge to 200' below Baker River",
+          "rules": [
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Selective gear rules, single barbless hook only", "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Salmon", "seasonOpen": "09-16", "seasonClose": "10-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Bait prohibited Sept. Single-point barbless hooks.", "specialNotes": "Up to 2 coho and 2 pink. Release Chinook, chum, and sockeye." }
+          ]
+        },
+        {
+          "name": "Baker River confluence (200' above to 200' below)",
+          "rules": [
+            { "species": "All species", "seasonOpen": "06-01", "seasonClose": "09-15", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "CLOSED WATERS Jun 1 - Sep 15." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "09-16", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Bait prohibited. Single-point barbless hooks.", "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Salmon", "seasonOpen": "09-16", "seasonClose": "10-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Bait prohibited. Single-point barbless hooks.", "specialNotes": "Up to 2 coho and 2 pink. Release Chinook, chum, and sockeye." }
+          ]
+        },
+        {
+          "name": "200' above Baker River to Hwy 530 Bridge (Rockport)",
+          "rules": [
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Selective gear rules, single barbless hook only", "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 8, "maxSize": null, "gearRestrictions": "Selective gear rules, single barbless hook only", "specialNotes": "Cutthroat and wild rainbow: min 14\"." },
+            { "species": "Salmon", "seasonOpen": "09-16", "seasonClose": "10-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Bait prohibited Sept. Single-point barbless hooks.", "specialNotes": "Up to 2 coho and 2 pink. Release Chinook, chum, and sockeye." }
+          ]
+        },
+        {
+          "name": "Hwy 530 Bridge (Rockport) to Marblemount Bridge",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "06-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 8, "maxSize": null, "gearRestrictions": "Anti-snagging rule Jun-Jul 15. Selective gear rules Jul 16-Sep 15.", "specialNotes": "Cutthroat and wild rainbow: min 14\"." },
+            { "species": "Salmon", "seasonOpen": "09-16", "seasonClose": "10-31", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Bait prohibited Sept. Single-point barbless hooks.", "specialNotes": "Up to 2 coho and 2 pink. Release Chinook, chum, and sockeye." }
+          ]
+        }
+      ]
+    },
+    "skokomish-river": {
+      "name": "Skokomish River",
+      "county": "Mason",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules", "specialNotes": "Release cutthroat trout and wild rainbow trout." }
+      ]
+    },
+    "skookumchuck-river": {
+      "name": "Skookumchuck River",
+      "county": "Lewis",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "04-30", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "10-16", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Single-point barbless hooks required. Night closure.", "specialNotes": "Up to 2 adults Oct, 1 adult Nov-Dec. Release adult Chinook." }
+      ]
+    },
+    "skykomish-river": {
+      "name": "Skykomish River",
+      "county": "Snohomish",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth to 2,500' downstream Lewis St Bridge (Monroe)",
+          "rules": [
+            { "species": "Salmon", "seasonOpen": "06-10", "seasonClose": "07-10", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Anti-snagging rule", "specialNotes": "Release all salmon except hatchery Chinook." },
+            { "species": "Salmon", "seasonOpen": "10-13", "seasonClose": "11-30", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Anti-snagging rule", "specialNotes": "Up to 2 coho. Release Chinook and chum." },
+            { "species": "Trout", "seasonOpen": "10-13", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "10-13", "seasonClose": "01-31", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." }
+          ]
+        },
+        {
+          "name": "2,500' downstream Lewis St Bridge to Lewis St Bridge boat ramp",
+          "rules": [
+            { "species": "Salmon", "seasonOpen": "06-10", "seasonClose": "07-10", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Anti-snagging rule", "specialNotes": "Release all salmon except hatchery Chinook." },
+            { "species": "Salmon", "seasonOpen": "10-13", "seasonClose": "11-30", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Anti-snagging rule", "specialNotes": "Up to 2 coho. Release Chinook and chum." },
+            { "species": "Trout", "seasonOpen": "10-13", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches. Nov 1-Jan 31 no floating devices." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "10-13", "seasonClose": "01-31", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit. Nov 1-Jan 31 no floating devices." }
+          ]
+        },
+        {
+          "name": "Lewis St Bridge boat ramp to 1,500' upstream Reiter Ponds outlet",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "06-10", "seasonClose": "07-13", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "02-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "06-10", "seasonClose": "07-13", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "11-01", "seasonClose": "02-15", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." }
+          ]
+        },
+        {
+          "name": "1,500' upstream Reiter Ponds to confluence North/South forks",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "06-10", "seasonClose": "07-13", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "02-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "06-10", "seasonClose": "07-13", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "11-01", "seasonClose": "02-15", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." }
+          ]
+        }
+      ]
+    },
+    "snohomish-river": {
+      "name": "Snohomish River",
+      "county": "Snohomish",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Burlington-Northern RR bridges to confluence Skykomish/Snoqualmie",
+          "rules": [
+            { "species": "Salmon", "seasonOpen": "08-23", "seasonClose": "11-30", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule. Single-point barbless hooks required.", "specialNotes": "Up to 2 coho. Release Chinook and chum." },
+            { "species": "Trout", "seasonOpen": "08-23", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Dolly Varden/Bull Trout", "seasonOpen": "08-23", "seasonClose": "01-31", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." },
+            { "species": "Sturgeon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Catch-and-release only." }
+          ]
+        }
+      ]
+    },
+    "snoqualmie-river": {
+      "name": "Snoqualmie River",
+      "county": "King",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mouth to Plum access boat ramp",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure Nov.", "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." }
+          ]
+        },
+        {
+          "name": "Plum access boat ramp to mouth of Tokul Creek",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "02-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "No floating devices Nov 1-Feb 15.", "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." }
+          ]
+        },
+        {
+          "name": "Tokul Creek to Snoqualmie Falls",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "02-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure Nov.", "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." }
+          ]
+        },
+        {
+          "name": "Snoqualmie Falls upstream (incl North/South forks, excl Middle Fork)",
+          "rules": [
+            { "species": "All game fish", "seasonOpen": "05-24", "seasonClose": "10-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules. Internal combustion motors prohibited.", "specialNotes": "Statewide min. size/daily limit." },
+            { "species": "All game fish", "seasonOpen": "11-01", "seasonClose": "05-23", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules. Internal combustion motors prohibited.", "specialNotes": "Catch-and-release only." }
+          ]
+        },
+        {
+          "name": "Middle Fork Snoqualmie (mouth upstream incl tributaries)",
+          "rules": [
+            { "species": "All game fish", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules. Internal combustion motors prohibited.", "specialNotes": "Catch-and-release only. Year-round." }
+          ]
+        }
+      ]
+    },
+    "sol-duc-river": {
+      "name": "Sol Duc River",
+      "county": "Clallam",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Only 1 single-point barbless hook allowed. Internal combustion motors prohibited.", "specialNotes": "Release cutthroat trout and wild rainbow trout." },
+        { "species": "Salmon", "seasonOpen": "02-01", "seasonClose": "12-15", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Up to 3 adults including no more than 1 wild adult may be retained. Release sockeye." }
+      ]
+    },
+    "stillaguamish-river": {
+      "name": "Stillaguamish River",
+      "county": "Snohomish",
+      "type": "RIVER",
+      "region": "westside",
+      "sections": [
+        {
+          "name": "Mainstem and sloughs downstream of Marine Drive",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule Aug 1-Nov 30.", "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+            { "species": "Sturgeon", "seasonOpen": "01-01", "seasonClose": "12-31", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Night closure.", "specialNotes": "Catch-and-release only." }
+          ]
+        },
+        {
+          "name": "Marine Drive upstream to forks",
+          "rules": [
+            { "species": "Salmon", "seasonOpen": "09-22", "seasonClose": "11-30", "dailyLimit": 2, "minSize": 12, "maxSize": null, "gearRestrictions": null, "specialNotes": "Release Chinook, pink, and chum." },
+            { "species": "Trout", "seasonOpen": "09-22", "seasonClose": "11-30", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Catch-and-release only." },
+            { "species": "Trout", "seasonOpen": "12-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide rules. Cutthroat and wild rainbow: min 14 inches." },
+            { "species": "Hatchery steelhead", "seasonOpen": "09-22", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": null }
+          ]
+        },
+        {
+          "name": "North Fork: mouth to Hwy 530 Bridge (Oso)",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "09-01", "seasonClose": "11-30", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "Fly fishing only Sept-Nov. Motors prohibited.", "specialNotes": "Catch-and-release only." },
+            { "species": "Trout", "seasonOpen": "12-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Motors prohibited.", "specialNotes": "Statewide rules. Cutthroat and wild rainbow: min 14 inches." },
+            { "species": "Hatchery steelhead", "seasonOpen": "09-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "Motors prohibited.", "specialNotes": null }
+          ]
+        },
+        {
+          "name": "North Fork: Hwy 530 Bridge to French Creek",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "11-30", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": "No floating devices.", "specialNotes": "Catch-and-release only." },
+            { "species": "Trout", "seasonOpen": "12-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "No floating devices.", "specialNotes": "Statewide rules. Cutthroat and wild rainbow: min 14 inches." },
+            { "species": "Hatchery steelhead", "seasonOpen": "11-01", "seasonClose": "01-31", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": "No floating devices.", "specialNotes": null }
+          ]
+        },
+        {
+          "name": "North Fork: French Creek to Swede Heaven Bridge",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "11-30", "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Catch-and-release only." },
+            { "species": "Trout", "seasonOpen": "12-01", "seasonClose": "02-15", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide rules. Cutthroat and wild rainbow: min 14 inches." },
+            { "species": "Hatchery steelhead", "seasonOpen": "11-01", "seasonClose": "02-15", "dailyLimit": 2, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": null }
+          ]
+        },
+        {
+          "name": "North Fork: Swede Heaven Bridge to North Fork Falls",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": "Selective gear rules.", "specialNotes": "Cutthroat and wild rainbow: min 14 inches." }
+          ]
+        },
+        {
+          "name": "South Fork: mouth to 400' below Granite Falls fishway",
+          "rules": [
+            { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat and wild rainbow: min 14 inches." }
+          ]
+        },
+        {
+          "name": "South Fork: 400' below Granite Falls fishway to Mountain Loop Hwy Bridge",
+          "rules": [
+            { "species": "All species", "seasonOpen": null, "seasonClose": null, "dailyLimit": 0, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "CLOSED WATERS." }
+          ]
+        },
+        {
+          "name": "South Fork: Mountain Loop Hwy Bridge upstream",
+          "rules": [
+            { "species": "All game fish", "seasonOpen": "05-24", "seasonClose": "11-30", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Statewide min. size/daily limit." }
+          ]
+        }
+      ]
+    },
+    "sultan-river": {
+      "name": "Sultan River",
+      "county": "Snohomish",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Dolly Varden/Bull Trout", "seasonOpen": "11-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." },
+        { "species": "Trout", "seasonOpen": "11-01", "seasonClose": "01-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." }
+      ]
+    },
+    "wallace-river": {
+      "name": "Wallace River",
+      "county": "Snohomish",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Dolly Varden/Bull Trout", "seasonOpen": "10-13", "seasonClose": "02-15", "dailyLimit": 5, "minSize": 20, "maxSize": null, "gearRestrictions": null, "specialNotes": "May be retained as part of trout daily limit." },
+        { "species": "Salmon", "seasonOpen": "10-13", "seasonClose": "11-30", "dailyLimit": 4, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Anti-snagging rule.", "specialNotes": "Up to 2 wild coho. Release Chinook and chum." }
+      ]
+    },
+    "willapa-river": {
+      "name": "Willapa River",
+      "county": "Pacific",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "03-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "08-01", "seasonClose": "01-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Night closure. Single-point barbless hooks required.", "specialNotes": "Up to 2 adults including no more than 1 wild coho may be retained. Release wild Chinook. Two-Pole allowed." }
+      ]
+    },
+    "wynoochee-river": {
+      "name": "Wynoochee River",
+      "county": "Grays Harbor",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "03-31", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "10-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Single-point barbless hooks required", "specialNotes": "Up to 2 adults Oct, 1 adult Nov-Dec. Release adult Chinook." }
+      ]
+    },
+    "wishkah-river": {
+      "name": "Wishkah River",
+      "county": "Grays Harbor",
+      "type": "RIVER",
+      "region": "westside",
+      "rules": [
+        { "species": "Trout", "seasonOpen": "05-24", "seasonClose": "02-28", "dailyLimit": 5, "minSize": null, "maxSize": null, "gearRestrictions": null, "specialNotes": "Cutthroat trout and wild rainbow trout: min. size 14 inches." },
+        { "species": "Salmon", "seasonOpen": "10-01", "seasonClose": "12-31", "dailyLimit": 6, "minSize": 12, "maxSize": null, "gearRestrictions": "Single-point barbless hooks required", "specialNotes": "Up to 2 adults Oct, 1 adult Nov-Dec. Release adult Chinook." }
+      ]
+    }
+  }
+}

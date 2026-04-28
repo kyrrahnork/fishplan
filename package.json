@@ -1,0 +1,23 @@
+{
+  "name": "fishing-trip-planner",
+  "version": "1.0.0",
+  "description": "A web application to help Washington State anglers plan fishing trips based on available time, reachable locations, and current WDFW regulations.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "vitest --run"
+  },
+  "keywords": ["fishing", "trip-planner", "washington-state", "wdfw"],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.1.4",
+    "fast-check": "^4.1.1"
+  }
+}
